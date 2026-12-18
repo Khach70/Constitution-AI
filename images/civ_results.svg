@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="200" viewBox="0 0 660 200">
+<rect width="660" height="200" fill="#fff"/><g font-family="Arial,sans-serif" font-size="15" fill="#22334a">
+<text x="18" y="26" font-weight="bold">Контрольные вызовы CIV (n=24)</text>
+<text x="18" y="65">Без источников</text><rect x="235" y="47" width="320" height="23" fill="#425f9c"/><text x="565" y="65">16</text>
+<text x="18" y="109">Частичный индикатор</text><rect x="235" y="91" width="80" height="23" fill="#425f9c"/><text x="325" y="109">4</text>
+<text x="18" y="153">Прямое не установлено</text><rect x="235" y="135" width="80" height="23" fill="#425f9c"/><text x="325" y="153">4</text>
+<text x="18" y="185" font-size="12">Технические статусы, не оценка юридической точности.</text></g></svg>
