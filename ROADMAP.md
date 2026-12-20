@@ -1,9 +1,16 @@
-# Roadmap
+# Roadmap / Дорожная карта
 
-1. Obtain independent legal and information-retrieval expert annotations using the prepared blinded forms.
-2. Evaluate contextual relevance and branch merging with held-out queries at fixed K.
-3. Review overlapping CIV claims while preserving independent legal conditions; measure time and coverage separately.
-4. Improve source provenance and distinguish direct corroboration from analogy.
-5. Complete independent CPU/GPU hardware, protected launch and protected PDF opening acceptance before considering production.
+## Stable research baseline / Стабильная исследовательская основа
 
-These are proposals. No new algorithm is integrated or approved by this document.
+Version 2.0.16: technical acceptance and local installation completed by the owner. Use the application shutdown button. Direct window closure may leave background processes.
+
+Версия 2.0.16 прошла техническую приёмку и установку владельцем. При закрытии окна крестиком могут остаться фоновые процессы. Завершайте работу кнопкой выключения приложения.
+
+## Next steps / Следующие этапы
+
+1. Address WINDOW_CLOSE in a future update. Исправление WINDOW_CLOSE запланировано на следующее обновление.
+2. Obtain documentary rights for adapter training inputs, constitutional translations and historical JSONL before distributing the full installer. Подтвердить права на эти материалы перед выпуском полного установщика.
+3. Continue independent expert evaluation and scientific documentation during future coursework and thesis research. Независимая экспертиза и отдельная научная документация остаются перспективными работами.
+
+No new training or application changes are part of this documentation release.
+Обновление документации не включает обучение или изменение приложения.
