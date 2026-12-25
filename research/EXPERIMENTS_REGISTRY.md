@@ -66,3 +66,6 @@ ZIP-архивы опубликованы в GitHub Releases: `v2.0.16-experimen
 - АРХ ИВ/США.zip (1.41 МБ)
 - АРХ ИВ/ФРГ.zip (2.14 МБ)
 - АРХ ИВ/Япония.zip (2.36 МБ)
+
+## Соответствие имён
+В GitHub Releases кириллица в именах файлов удаляется API, поэтому архивы опубликованы с латинскими именами: Argentina, Germany, Kazakhstan, China, Singapore, USA, Finland, France, Estonia, Japan; папка АРХ ИВ — с префиксом ARCHIVE_. Оригинальные имена — на Google Drive.
