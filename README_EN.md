@@ -59,3 +59,16 @@ The application installer is downloaded separately from Google Drive.
 The application supports article retrieval, research proposals, individual decisions, CIV analysis, revision recovery and DOCX/PDF/TXT/JSON export. CIV similarity does not establish legal equivalence. Independent expert validation remains pending.
 
 Use the application's shutdown button. Closing the browser window directly may leave background processes. This repository publishes documentation; protected source, model weights, user projects and credentials are excluded.
+
+## Complete research evidence
+
+[Open the research evidence collection](https://drive.google.com/drive/folders/1CA9jTGQqM-4_9YeDeO-YBzQteN7FiWUX)
+
+The collection includes 59 research archives covering
+10 countries, individual country folders, a consolidated
+214.68 MB ZIP archive and a CSV registry.
+
+The complete research evidence is not included in the
+GitHub documentation ZIP. Access is controlled by the
+owner and provided to authorized recipients.
+
