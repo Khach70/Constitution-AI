@@ -1,61 +1,72 @@
 # CONSTITUTION AI 2.0 GLOBAL · KHACHSTD
 
-![KHACHSTD emblem](images/logo.png)
+<img src="images/logo.png" alt="Эмблема KHACHSTD" width="320">
 
-Local constitutional research assistant by **Khachatur Poghosyan**. Stable research version **2.0.16**.
+Локальный ИИ-ассистент для конституционных исследований. Автор — **Khachatur Poghosyan**. Стабильная исследовательская версия **2.0.16**.
 
-[Русская версия](README_RU.md) · [Roadmap](ROADMAP.md) · [Citation](CITATION.cff)
+[English version](README_EN.md) · [Дорожная карта](ROADMAP.md) · [Цитирование](CITATION.cff)
 
-## Download and installation
+## Быстрый доступ
 
-The [official Google Drive release folder](https://drive.google.com/drive/folders/1nYiUypaL3fJm9beJsvKc8KoW8FbCUWUk) contains the installer, seven BIN files and SHA256SUMS.txt. Access remains subject to the owner's sharing settings. Download all nine files into one directory and verify SHA-256 before running Setup.exe. See the [installation guide](releases/README.md).
+### 1. Скачать приложение
 
+Автономный установщик для Windows, версия 2.0.16.
+Общий размер — около 11,92 ГБ.
 
-## Completed academic and research projects
+**[Скачать приложение через Google Drive](https://drive.google.com/drive/folders/1nYiUypaL3fJm9beJsvKc8KoW8FbCUWUk)**
 
-| Document | PDF | Word |
+Доступ определяется настройками владельца.
+
+Скачайте все девять файлов в одну папку: установщик EXE, семь файлов BIN и SHA256SUMS.txt. Проверьте контрольные суммы SHA-256, затем запустите скачанный EXE-файл установщика.
+
+### 2. Скачать все научные материалы
+
+**[Скачать единый ZIP-архив](https://github.com/Khach70/Constitution-AI/archive/refs/heads/main.zip)**
+
+Дипломный проект, курсовые работы, реестр запросов,
+научная и техническая документация.
+Установщик в архив не входит.
+
+### 3. Как установить и использовать приложение
+
+- [Инструкция по установке](releases/README.md)
+- [Руководство пользователя PDF](docs/USER_MANUAL_RU.pdf?raw=true)
+- [Руководство пользователя онлайн](docs/USER_MANUAL_RU.md)
+
+### 4. Научные и учебные работы
+
+- [Открыть научные и учебные работы](coursework/README.md)
+- [Дипломный проект](thesis/README.md)
+- [Научный отчёт](docs/SCIENTIFIC_REPORT.md)
+
+---
+
+## Готовые научные работы и материалы
+
+| Документ | PDF | Word |
 |---|---|---|
-| Diploma thesis | [Download PDF](coursework/CONSTITUTION_AI_Дипломный_ПХА.pdf?raw=true) | [Download Word](coursework/CONSTITUTION_AI_Дипломный_ПХА.docx?raw=true) |
-| Comparative coursework — 10 countries | [Download PDF](coursework/CONSTITUTION_AI_Курсовая_работа_10_стран_ПХА.pdf?raw=true) | [Download Word](coursework/CONSTITUTION_AI_Курсовая_работа_10_стран_ПХА.docx?raw=true) |
-| Data Science coursework | [Download PDF](coursework/CONSTITUTION_AI_Курсовой_проект_Data_Science_УИИ%20_ПХА_.pdf?raw=true) | [Download Word](coursework/CONSTITUTION_AI_Курсовой_проект_Data_Science_УИИ%20_ПХА_.docx?raw=true) |
-| Complete research query registry | [Download PDF](coursework/CONSTITUTION_AI_Полный_реестр_исследовательских_запросов_ПХА.pdf?raw=true) | [Download Word](coursework/CONSTITUTION_AI_Полный_реестр_исследовательских_запросов_ПХА.docx?raw=true) |
+| Дипломный проект | [Скачать PDF](coursework/CONSTITUTION_AI_Дипломный_ПХА.pdf?raw=true) | [Скачать Word](coursework/CONSTITUTION_AI_Дипломный_ПХА.docx?raw=true) |
+| Курсовая работа — исследование 10 стран | [Скачать PDF](coursework/CONSTITUTION_AI_Курсовая_работа_10_стран_ПХА.pdf?raw=true) | [Скачать Word](coursework/CONSTITUTION_AI_Курсовая_работа_10_стран_ПХА.docx?raw=true) |
+| Курсовой проект Data Science | [Скачать PDF](coursework/CONSTITUTION_AI_Курсовой_проект_Data_Science_УИИ%20_ПХА_.pdf?raw=true) | [Скачать Word](coursework/CONSTITUTION_AI_Курсовой_проект_Data_Science_УИИ%20_ПХА_.docx?raw=true) |
+| Полный реестр исследовательских запросов | [Скачать PDF](coursework/CONSTITUTION_AI_Полный_реестр_исследовательских_запросов_ПХА.pdf?raw=true) | [Скачать Word](coursework/CONSTITUTION_AI_Полный_реестр_исследовательских_запросов_ПХА.docx?raw=true) |
 
-The academic documents are provided in Russian.
+## Сопровождающая документация
 
-## Application user manual
+- [Научный отчёт](docs/SCIENTIFIC_REPORT.md)
+- [Методология исследований](docs/RESEARCH_METHODOLOGY.md)
+- [Архитектура приложения](docs/ARCHITECTURE.md)
+- [Модели и обучение](docs/MODELS_AND_TRAINING.md)
+- [Результаты испытаний](docs/TEST_RESULTS.md)
+- [Вспомогательные материалы](docs/SUPPORTING_MATERIALS.md)
+- [Реестр экспериментов](research/EXPERIMENTS_REGISTRY.md)
 
-- [Download Russian user manual PDF](docs/USER_MANUAL_RU.pdf?raw=true)
-- [Read user guide online](docs/USER_GUIDE.md)
-- [Installation instructions](releases/README.md)
+## Дополнительная информация
 
-## Supporting documentation
+- [Функции и примеры](docs/DEMONSTRATIONS.md)
+- [История разработки](CHANGELOG.md)
+- [Перспективы развития](ROADMAP.md)
+- [Лицензирование и атрибуция](docs/LICENSING.md)
 
-- [Scientific report](docs/SCIENTIFIC_REPORT.md)
-- [Research methodology](docs/RESEARCH_METHODOLOGY.md)
-- [Application architecture](docs/ARCHITECTURE.md)
-- [Models and training](docs/MODELS_AND_TRAINING.md)
-- [Test results](docs/TEST_RESULTS.md)
-- [Supporting materials](docs/SUPPORTING_MATERIALS.md)
-- [Experiments registry](research/EXPERIMENTS_REGISTRY.md)
+Приложение поддерживает поиск статей, рассмотрение предложений, индивидуальные решения, CIV, восстановление редакций и экспорт DOCX/PDF/TXT/JSON. Сходство CIV не устанавливает юридическую эквивалентность. Независимая экспертиза ожидается.
 
-## Download all academic materials
-
-**[Download documentation and academic projects as one ZIP archive](https://github.com/Khach70/Constitution-AI/archive/refs/heads/main.zip)**
-
-The application installer is downloaded separately from Google Drive.
-
-## Explore
-
-- [User manual](docs/USER_GUIDE.md) · [Russian PDF](docs/USER_MANUAL_RU.pdf)
-- [Features and demonstrations](docs/DEMONSTRATIONS.md)
-- [Technical documentation and architecture](docs/ARCHITECTURE.md)
-- [Model training methodology](docs/MODELS_AND_TRAINING.md)
-- [Research methodology](docs/RESEARCH_METHODOLOGY.md) · [Scientific report](docs/SCIENTIFIC_REPORT.md)
-- [Coursework](coursework/README.md) · [Thesis](thesis/README.md)
-- [Test results](docs/TEST_RESULTS.md) · [Supporting materials](docs/SUPPORTING_MATERIALS.md)
-- [Development history](CHANGELOG.md) · [Future plans](ROADMAP.md)
-- [Licensing and attribution](docs/LICENSING.md)
-
-The application supports article retrieval, research proposals, individual decisions, CIV analysis, revision recovery and DOCX/PDF/TXT/JSON export. CIV similarity does not establish legal equivalence. Independent expert validation remains pending.
-
-Use the application's shutdown button. Closing the browser window directly may leave background processes. This repository publishes documentation; protected source, model weights, user projects and credentials are excluded.
+Завершайте работу кнопкой выключения приложения. Закрытие окна браузера крестиком может оставить фоновые процессы. Репозиторий содержит документацию. Защищённый код, веса моделей, пользовательские проекты и секреты исключены.
